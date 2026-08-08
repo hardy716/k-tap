@@ -1,0 +1,16 @@
+// K-Tap base build configuration
+//
+// AdMob identifiers default to Google's public TEST IDs so anyone who
+// clones this repo can build and run without touching an account. Real
+// production IDs live in Config/Secrets.xcconfig (gitignored); the
+// #include below silently picks them up when the file exists.
+//
+// See Config/Secrets.example.xcconfig for the template.
+
+// ─── AdMob (safe defaults — Google test IDs, non-monetized) ────────────
+GAD_APPLICATION_IDENTIFIER = ca-app-pub-3940256099942544~1458002511
+GAD_AD_UNIT_ID_BANNER      = ca-app-pub-3940256099942544/2934735716
+
+// ─── Optional override with real production IDs ────────────────────────
+// The '?' makes the include optional: no error if the file is missing.
+#include? "Secrets.xcconfig"

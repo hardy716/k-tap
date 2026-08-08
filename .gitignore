@@ -34,11 +34,10 @@ playground.xcworkspace
 # ─── Swift Package Manager ────────────────────────
 .build/
 .swiftpm/
-Packages/
 Package.pins
-Package.resolved
-# Note: If you want reproducible builds across machines/CI, remove the line above
-# and commit Package.resolved. Common practice for apps: commit it.
+# Note: Package.resolved IS committed for reproducible SPM dependency versions.
+# Note: Local packages under Packages/<Name>/ ARE committed (source dirs only;
+# each package's .build/ and .swiftpm/ are still ignored by the rules above).
 
 # ─── CocoaPods / Carthage (not used here, but future-proofing) ─
 Pods/

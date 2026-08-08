@@ -1,0 +1,35 @@
+{
+  "identifier" : "F1E5D3A2-KTAP-STOREKIT-CONFIG-000000000001",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "1.99",
+      "familyShareable" : false,
+      "internalID" : "A1B2C3D4-1111-2222-3333-444455556666",
+      "localizations" : [
+        {
+          "description" : "Add unlimited custom phrases and remove all ads. One-time purchase, yours forever.",
+          "displayName" : "K-Tap Unlimited",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.ktap.unlimited",
+      "referenceName" : "K-Tap Unlimited",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "0",
+    "_developerTeamID" : "0",
+    "_lastSynchronizedDate" : 0
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

@@ -1,0 +1,1186 @@
+[
+  {
+    "id": "greet_hello",
+    "category": "Greetings",
+    "englishText": "Hello",
+    "koreanText": "안녕하세요",
+    "pronunciation": "an-nyeong-ha-se-yo",
+    "imageName": "hand.wave.fill",
+    "examples": [
+      {
+        "englishText": "Nice to meet you",
+        "koreanText": "만나서 반갑습니다"
+      },
+      {
+        "englishText": "How are you?",
+        "koreanText": "잘 지내세요?"
+      }
+    ]
+  },
+  {
+    "id": "greet_thanks",
+    "category": "Greetings",
+    "englishText": "Thank you",
+    "koreanText": "감사합니다",
+    "pronunciation": "gam-sa-ham-ni-da",
+    "imageName": "heart.fill",
+    "examples": [
+      {
+        "englishText": "You're welcome",
+        "koreanText": "천만에요"
+      },
+      {
+        "englishText": "Thanks a lot",
+        "koreanText": "정말 감사합니다"
+      }
+    ]
+  },
+  {
+    "id": "greet_sorry",
+    "category": "Greetings",
+    "englishText": "Sorry / Excuse me",
+    "koreanText": "죄송합니다",
+    "pronunciation": "joe-song-ham-ni-da",
+    "imageName": "hand.raised.fill",
+    "examples": [
+      {
+        "englishText": "It's okay",
+        "koreanText": "괜찮아요"
+      },
+      {
+        "englishText": "Excuse me a moment",
+        "koreanText": "잠시만요"
+      }
+    ]
+  },
+  {
+    "id": "greet_goodbye",
+    "category": "Greetings",
+    "englishText": "Goodbye",
+    "koreanText": "안녕히 가세요",
+    "pronunciation": "an-nyeong-hi ga-se-yo",
+    "imageName": "hand.wave",
+    "examples": [
+      {
+        "englishText": "See you again",
+        "koreanText": "또 만나요"
+      },
+      {
+        "englishText": "Have a good day",
+        "koreanText": "좋은 하루 되세요"
+      }
+    ]
+  },
+  {
+    "id": "greet_yes",
+    "category": "Greetings",
+    "englishText": "Yes",
+    "koreanText": "네",
+    "pronunciation": "ne",
+    "imageName": "checkmark.circle.fill",
+    "examples": [
+      {
+        "englishText": "That's right",
+        "koreanText": "맞아요"
+      },
+      {
+        "englishText": "Okay",
+        "koreanText": "알겠어요"
+      }
+    ]
+  },
+  {
+    "id": "greet_no",
+    "category": "Greetings",
+    "englishText": "No",
+    "koreanText": "아니요",
+    "pronunciation": "a-ni-yo",
+    "imageName": "xmark.circle.fill",
+    "examples": [
+      {
+        "englishText": "No thanks",
+        "koreanText": "괜찮아요"
+      },
+      {
+        "englishText": "That's not right",
+        "koreanText": "아니에요"
+      }
+    ]
+  },
+  {
+    "id": "greet_understand",
+    "category": "Greetings",
+    "englishText": "I don't understand",
+    "koreanText": "이해 못했어요",
+    "pronunciation": "i-hae mot-hae-sseo-yo",
+    "imageName": "questionmark.circle.fill",
+    "examples": [
+      {
+        "englishText": "What did you say?",
+        "koreanText": "뭐라고 하셨어요?"
+      },
+      {
+        "englishText": "Say it again, please",
+        "koreanText": "다시 말해주세요"
+      }
+    ]
+  },
+  {
+    "id": "greet_english",
+    "category": "Greetings",
+    "englishText": "Do you speak English?",
+    "koreanText": "영어 하세요?",
+    "pronunciation": "yeong-eo ha-se-yo?",
+    "imageName": "text.bubble.fill",
+    "examples": [
+      {
+        "englishText": "Just a little",
+        "koreanText": "조금이요"
+      },
+      {
+        "englishText": "Is there someone who speaks English?",
+        "koreanText": "영어 하는 분 있어요?"
+      }
+    ]
+  },
+  {
+    "id": "greet_help",
+    "category": "Greetings",
+    "englishText": "Please help me",
+    "koreanText": "도와주세요",
+    "pronunciation": "do-wa-ju-se-yo",
+    "imageName": "person.2.wave.2.fill",
+    "examples": [
+      {
+        "englishText": "Can you help me a moment?",
+        "koreanText": "잠깐 도와주실 수 있어요?"
+      },
+      {
+        "englishText": "I need help",
+        "koreanText": "도움이 필요해요"
+      }
+    ]
+  },
+  {
+    "id": "comm_nokorean",
+    "category": "Communication",
+    "englishText": "I don't speak Korean",
+    "koreanText": "한국어 못해요",
+    "pronunciation": "han-gu-geo mot-hae-yo",
+    "imageName": "character.bubble.fill",
+    "examples": [
+      {
+        "englishText": "I only speak English",
+        "koreanText": "영어만 할 수 있어요"
+      },
+      {
+        "englishText": "I'm learning Korean",
+        "koreanText": "한국어 배우고 있어요"
+      }
+    ]
+  },
+  {
+    "id": "comm_slowly",
+    "category": "Communication",
+    "englishText": "Speak slowly, please",
+    "koreanText": "천천히 말해주세요",
+    "pronunciation": "cheon-cheon-hi mal-hae-ju-se-yo",
+    "imageName": "tortoise.fill",
+    "examples": [
+      {
+        "englishText": "One more time, please",
+        "koreanText": "한 번 더 말해주세요"
+      },
+      {
+        "englishText": "I didn't catch that",
+        "koreanText": "잘 못 들었어요"
+      }
+    ]
+  },
+  {
+    "id": "comm_writedown",
+    "category": "Communication",
+    "englishText": "Please write it down",
+    "koreanText": "적어주세요",
+    "pronunciation": "jeo-geo-ju-se-yo",
+    "imageName": "square.and.pencil",
+    "examples": [
+      {
+        "englishText": "Please write it in English",
+        "koreanText": "영어로 적어주세요"
+      },
+      {
+        "englishText": "Please show me on the map",
+        "koreanText": "지도에 표시해주세요"
+      }
+    ]
+  },
+  {
+    "id": "comm_moment",
+    "category": "Communication",
+    "englishText": "One moment, please",
+    "koreanText": "잠시만요",
+    "pronunciation": "jam-si-man-yo",
+    "imageName": "clock.fill",
+    "examples": [
+      {
+        "englishText": "Please wait a moment",
+        "koreanText": "잠깐 기다려주세요"
+      },
+      {
+        "englishText": "I'm looking",
+        "koreanText": "찾고 있어요"
+      }
+    ]
+  },
+  {
+    "id": "directions_where",
+    "category": "Directions",
+    "englishText": "Where is this place?",
+    "koreanText": "여기가 어디예요?",
+    "pronunciation": "yeo-gi-ga eo-di-ye-yo?",
+    "imageName": "map.fill",
+    "examples": [
+      {
+        "englishText": "How do I get there?",
+        "koreanText": "어떻게 가요?"
+      },
+      {
+        "englishText": "Is it far?",
+        "koreanText": "멀어요?"
+      }
+    ]
+  },
+  {
+    "id": "directions_station",
+    "category": "Directions",
+    "englishText": "Where is the subway station?",
+    "koreanText": "지하철역이 어디예요?",
+    "pronunciation": "ji-ha-cheol-yeo-gi eo-di-ye-yo?",
+    "imageName": "tram.fill",
+    "examples": [
+      {
+        "englishText": "Which line should I take?",
+        "koreanText": "몇 호선 타야 해요?"
+      },
+      {
+        "englishText": "Where do I transfer?",
+        "koreanText": "어디서 갈아타요?"
+      }
+    ]
+  },
+  {
+    "id": "directions_taxi",
+    "category": "Directions",
+    "englishText": "Please take me to this address",
+    "koreanText": "이 주소로 가주세요",
+    "pronunciation": "i ju-so-ro ga-ju-se-yo",
+    "imageName": "car.fill",
+    "examples": [
+      {
+        "englishText": "Please hurry",
+        "koreanText": "빨리 가주세요"
+      },
+      {
+        "englishText": "How long will it take?",
+        "koreanText": "얼마나 걸려요?"
+      }
+    ]
+  },
+  {
+    "id": "directions_airport",
+    "category": "Directions",
+    "englishText": "To the airport, please",
+    "koreanText": "공항으로 가주세요",
+    "pronunciation": "gong-hang-eu-ro ga-ju-se-yo",
+    "imageName": "airplane",
+    "examples": [
+      {
+        "englishText": "Incheon airport, please",
+        "koreanText": "인천공항으로 가주세요"
+      },
+      {
+        "englishText": "Terminal 1, please",
+        "koreanText": "제1터미널로 가주세요"
+      }
+    ]
+  },
+  {
+    "id": "directions_hotel",
+    "category": "Directions",
+    "englishText": "To this hotel, please",
+    "koreanText": "이 호텔로 가주세요",
+    "pronunciation": "i ho-tel-lo ga-ju-se-yo",
+    "imageName": "bed.double.fill",
+    "examples": [
+      {
+        "englishText": "The hotel name is here",
+        "koreanText": "호텔 이름은 여기예요"
+      },
+      {
+        "englishText": "The address is on my phone",
+        "koreanText": "주소는 핸드폰에 있어요"
+      }
+    ]
+  },
+  {
+    "id": "directions_busstop",
+    "category": "Directions",
+    "englishText": "Where is the bus stop?",
+    "koreanText": "버스정류장이 어디예요?",
+    "pronunciation": "beo-seu-jeong-nyu-jang-i eo-di-ye-yo?",
+    "imageName": "bus.fill",
+    "examples": [
+      {
+        "englishText": "Which bus should I take?",
+        "koreanText": "몇 번 버스 타야 해요?"
+      },
+      {
+        "englishText": "Does this bus go to Hongdae?",
+        "koreanText": "이 버스 홍대 가요?"
+      }
+    ]
+  },
+  {
+    "id": "directions_left",
+    "category": "Directions",
+    "englishText": "Turn left",
+    "koreanText": "좌회전 해주세요",
+    "pronunciation": "jwa-hoe-jeon hae-ju-se-yo",
+    "imageName": "arrow.turn.up.left",
+    "examples": [
+      {
+        "englishText": "Left at the next corner",
+        "koreanText": "다음 코너에서 좌회전이요"
+      },
+      {
+        "englishText": "Left over there",
+        "koreanText": "저기서 왼쪽이요"
+      }
+    ]
+  },
+  {
+    "id": "directions_right",
+    "category": "Directions",
+    "englishText": "Turn right",
+    "koreanText": "우회전 해주세요",
+    "pronunciation": "u-hoe-jeon hae-ju-se-yo",
+    "imageName": "arrow.turn.up.right",
+    "examples": [
+      {
+        "englishText": "Right at the next corner",
+        "koreanText": "다음 코너에서 우회전이요"
+      },
+      {
+        "englishText": "Right over there",
+        "koreanText": "저기서 오른쪽이요"
+      }
+    ]
+  },
+  {
+    "id": "directions_straight",
+    "category": "Directions",
+    "englishText": "Go straight",
+    "koreanText": "직진해주세요",
+    "pronunciation": "jik-jin-hae-ju-se-yo",
+    "imageName": "arrow.up",
+    "examples": [
+      {
+        "englishText": "Straight a bit more",
+        "koreanText": "조금 더 직진해주세요"
+      },
+      {
+        "englishText": "Keep going",
+        "koreanText": "계속 가주세요"
+      }
+    ]
+  },
+  {
+    "id": "directions_stop",
+    "category": "Directions",
+    "englishText": "Stop here, please",
+    "koreanText": "여기서 세워주세요",
+    "pronunciation": "yeo-gi-seo se-wo-ju-se-yo",
+    "imageName": "stop.circle.fill",
+    "examples": [
+      {
+        "englishText": "Please stop over there",
+        "koreanText": "저기서 세워주세요"
+      },
+      {
+        "englishText": "This is fine",
+        "koreanText": "여기 괜찮아요"
+      }
+    ]
+  },
+  {
+    "id": "trans_ticket",
+    "category": "Transport",
+    "englishText": "One ticket to Busan, please",
+    "koreanText": "부산행 한 장 주세요",
+    "pronunciation": "bu-san-haeng han jang ju-se-yo",
+    "imageName": "ticket.fill",
+    "examples": [
+      {
+        "englishText": "Two tickets, please",
+        "koreanText": "두 장 주세요"
+      },
+      {
+        "englishText": "Round trip, please",
+        "koreanText": "왕복으로 주세요"
+      }
+    ]
+  },
+  {
+    "id": "trans_lasttrain",
+    "category": "Transport",
+    "englishText": "When is the last train?",
+    "koreanText": "막차 언제예요?",
+    "pronunciation": "mak-cha eon-je-ye-yo?",
+    "imageName": "moon.fill",
+    "examples": [
+      {
+        "englishText": "When is the first train?",
+        "koreanText": "첫차 언제예요?"
+      },
+      {
+        "englishText": "What time does it leave?",
+        "koreanText": "몇 시에 출발해요?"
+      }
+    ]
+  },
+  {
+    "id": "trans_platform",
+    "category": "Transport",
+    "englishText": "Which platform?",
+    "koreanText": "몇 번 플랫폼이에요?",
+    "pronunciation": "myeot beon peul-laet-pom-i-e-yo?",
+    "imageName": "number.circle.fill",
+    "examples": [
+      {
+        "englishText": "Which exit?",
+        "koreanText": "몇 번 출구예요?"
+      },
+      {
+        "englishText": "Which direction?",
+        "koreanText": "어느 방향이에요?"
+      }
+    ]
+  },
+  {
+    "id": "trans_tmoney",
+    "category": "Transport",
+    "englishText": "T-money card, please",
+    "koreanText": "티머니 카드 주세요",
+    "pronunciation": "ti-meo-ni ka-deu ju-se-yo",
+    "imageName": "creditcard.and.123",
+    "examples": [
+      {
+        "englishText": "I'd like to recharge it",
+        "koreanText": "충전해주세요"
+      },
+      {
+        "englishText": "10,000 won, please",
+        "koreanText": "만원 충전해주세요"
+      }
+    ]
+  },
+  {
+    "id": "trans_limo",
+    "category": "Transport",
+    "englishText": "Where is the airport limousine bus?",
+    "koreanText": "공항 리무진 어디예요?",
+    "pronunciation": "gong-hang ri-mu-jin eo-di-ye-yo?",
+    "imageName": "airplane.departure",
+    "examples": [
+      {
+        "englishText": "How much is it?",
+        "koreanText": "얼마예요?"
+      },
+      {
+        "englishText": "How long does it take?",
+        "koreanText": "얼마나 걸려요?"
+      }
+    ]
+  },
+  {
+    "id": "order_menu",
+    "category": "Ordering",
+    "englishText": "Menu, please",
+    "koreanText": "메뉴판 주세요",
+    "pronunciation": "me-nyu-pan ju-se-yo",
+    "imageName": "book.pages.fill",
+    "examples": [
+      {
+        "englishText": "Do you have an English menu?",
+        "koreanText": "영어 메뉴판 있어요?"
+      },
+      {
+        "englishText": "What do you recommend?",
+        "koreanText": "뭐가 맛있어요?"
+      }
+    ]
+  },
+  {
+    "id": "order_this",
+    "category": "Ordering",
+    "englishText": "I'll have this one",
+    "koreanText": "이거 주세요",
+    "pronunciation": "i-geo ju-se-yo",
+    "imageName": "hand.point.up.left.fill",
+    "examples": [
+      {
+        "englishText": "One of these, please",
+        "koreanText": "이거 하나 주세요"
+      },
+      {
+        "englishText": "Two of these, please",
+        "koreanText": "이거 두 개 주세요"
+      }
+    ]
+  },
+  {
+    "id": "order_spicy",
+    "category": "Ordering",
+    "englishText": "Not spicy, please",
+    "koreanText": "안 맵게 해주세요",
+    "pronunciation": "an maep-ge hae-ju-se-yo",
+    "imageName": "flame.fill",
+    "examples": [
+      {
+        "englishText": "A little spicy is okay",
+        "koreanText": "조금 매워도 괜찮아요"
+      },
+      {
+        "englishText": "I can't eat spicy food",
+        "koreanText": "매운 거 못 먹어요"
+      }
+    ]
+  },
+  {
+    "id": "order_water",
+    "category": "Ordering",
+    "englishText": "Water, please",
+    "koreanText": "물 좀 주세요",
+    "pronunciation": "mul jom ju-se-yo",
+    "imageName": "drop.fill",
+    "examples": [
+      {
+        "englishText": "Hot water, please",
+        "koreanText": "따뜻한 물 주세요"
+      },
+      {
+        "englishText": "Cold water, please",
+        "koreanText": "찬물 주세요"
+      }
+    ]
+  },
+  {
+    "id": "order_check",
+    "category": "Ordering",
+    "englishText": "Check, please",
+    "koreanText": "계산해 주세요",
+    "pronunciation": "gye-san-hae ju-se-yo",
+    "imageName": "doc.text.fill",
+    "examples": [
+      {
+        "englishText": "Together, please",
+        "koreanText": "같이 계산해 주세요"
+      },
+      {
+        "englishText": "Separately, please",
+        "koreanText": "따로 계산해 주세요"
+      }
+    ]
+  },
+  {
+    "id": "order_allergy",
+    "category": "Ordering",
+    "englishText": "I have an allergy",
+    "koreanText": "알러지가 있어요",
+    "pronunciation": "al-leo-ji-ga i-sseo-yo",
+    "imageName": "exclamationmark.triangle.fill",
+    "examples": [
+      {
+        "englishText": "I'm allergic to nuts",
+        "koreanText": "견과류 알러지가 있어요"
+      },
+      {
+        "englishText": "I'm allergic to seafood",
+        "koreanText": "해산물 알러지가 있어요"
+      }
+    ]
+  },
+  {
+    "id": "order_vegetarian",
+    "category": "Ordering",
+    "englishText": "Vegetarian, please",
+    "koreanText": "채식으로 주세요",
+    "pronunciation": "chae-si-geu-ro ju-se-yo",
+    "imageName": "leaf.fill",
+    "examples": [
+      {
+        "englishText": "Do you have vegetarian options?",
+        "koreanText": "채식 메뉴 있어요?"
+      },
+      {
+        "englishText": "No meat, please",
+        "koreanText": "고기 빼주세요"
+      }
+    ]
+  },
+  {
+    "id": "order_nopork",
+    "category": "Ordering",
+    "englishText": "No pork, please",
+    "koreanText": "돼지고기 빼주세요",
+    "pronunciation": "dwae-ji-go-gi ppae-ju-se-yo",
+    "imageName": "nosign",
+    "examples": [
+      {
+        "englishText": "Does it contain pork?",
+        "koreanText": "돼지고기 들어가요?"
+      },
+      {
+        "englishText": "No beef, please",
+        "koreanText": "소고기 빼주세요"
+      }
+    ]
+  },
+  {
+    "id": "order_togo",
+    "category": "Ordering",
+    "englishText": "To go, please",
+    "koreanText": "포장이요",
+    "pronunciation": "po-jang-i-yo",
+    "imageName": "bag.fill",
+    "examples": [
+      {
+        "englishText": "Please pack it up",
+        "koreanText": "포장해주세요"
+      },
+      {
+        "englishText": "Can I take the leftovers?",
+        "koreanText": "남은 거 포장돼요?"
+      }
+    ]
+  },
+  {
+    "id": "order_forhere",
+    "category": "Ordering",
+    "englishText": "For here, please",
+    "koreanText": "먹고 갈게요",
+    "pronunciation": "meok-go gal-ge-yo",
+    "imageName": "fork.knife",
+    "examples": [
+      {
+        "englishText": "Is there a seat?",
+        "koreanText": "자리 있어요?"
+      },
+      {
+        "englishText": "How long is the wait?",
+        "koreanText": "얼마나 기다려요?"
+      }
+    ]
+  },
+  {
+    "id": "order_refill",
+    "category": "Ordering",
+    "englishText": "Refill, please",
+    "koreanText": "리필해주세요",
+    "pronunciation": "ri-pil-hae-ju-se-yo",
+    "imageName": "arrow.clockwise.circle.fill",
+    "examples": [
+      {
+        "englishText": "More side dishes, please",
+        "koreanText": "반찬 더 주세요"
+      },
+      {
+        "englishText": "One more, please",
+        "koreanText": "하나 더 주세요"
+      }
+    ]
+  },
+  {
+    "id": "order_delicious",
+    "category": "Ordering",
+    "englishText": "It's delicious!",
+    "koreanText": "맛있어요!",
+    "pronunciation": "ma-si-sseo-yo!",
+    "imageName": "hand.thumbsup.fill",
+    "examples": [
+      {
+        "englishText": "Really tasty",
+        "koreanText": "정말 맛있어요"
+      },
+      {
+        "englishText": "This is my favorite",
+        "koreanText": "이게 제일 좋아요"
+      }
+    ]
+  },
+  {
+    "id": "price_howmuch",
+    "category": "Price",
+    "englishText": "How much is it?",
+    "koreanText": "얼마예요?",
+    "pronunciation": "eol-ma-ye-yo?",
+    "imageName": "wonsign.circle.fill",
+    "examples": [
+      {
+        "englishText": "That's too expensive",
+        "koreanText": "너무 비싸요"
+      },
+      {
+        "englishText": "Can you give me a discount?",
+        "koreanText": "할인해 주세요"
+      }
+    ]
+  },
+  {
+    "id": "price_card",
+    "category": "Price",
+    "englishText": "Can I pay by card?",
+    "koreanText": "카드로 결제할 수 있어요?",
+    "pronunciation": "ka-deu-ro gyeol-je-hal-su-i-sseo-yo?",
+    "imageName": "creditcard.fill",
+    "examples": [
+      {
+        "englishText": "I'll pay in cash",
+        "koreanText": "현금으로 낼게요"
+      },
+      {
+        "englishText": "Receipt, please",
+        "koreanText": "영수증 주세요"
+      }
+    ]
+  },
+  {
+    "id": "price_total",
+    "category": "Price",
+    "englishText": "What's the total?",
+    "koreanText": "총 얼마예요?",
+    "pronunciation": "chong eol-ma-ye-yo?",
+    "imageName": "sum",
+    "examples": [
+      {
+        "englishText": "Is that with tax?",
+        "koreanText": "세금 포함이에요?"
+      },
+      {
+        "englishText": "Please check again",
+        "koreanText": "다시 확인해주세요"
+      }
+    ]
+  },
+  {
+    "id": "price_taxrefund",
+    "category": "Price",
+    "englishText": "Tax refund, please",
+    "koreanText": "텍스 리펀 해주세요",
+    "pronunciation": "tek-seu ri-peon hae-ju-se-yo",
+    "imageName": "percent",
+    "examples": [
+      {
+        "englishText": "Can I get a tax refund?",
+        "koreanText": "텍스 리펀 되나요?"
+      },
+      {
+        "englishText": "I'm a tourist",
+        "koreanText": "저는 관광객이에요"
+      }
+    ]
+  },
+  {
+    "id": "price_cash",
+    "category": "Price",
+    "englishText": "Cash only?",
+    "koreanText": "현금만 되나요?",
+    "pronunciation": "hyeon-geum-man doe-na-yo?",
+    "imageName": "banknote.fill",
+    "examples": [
+      {
+        "englishText": "Where is the ATM?",
+        "koreanText": "ATM이 어디 있어요?"
+      },
+      {
+        "englishText": "Do you take foreign cards?",
+        "koreanText": "외국 카드 되나요?"
+      }
+    ]
+  },
+  {
+    "id": "price_applepay",
+    "category": "Price",
+    "englishText": "Do you take Apple Pay?",
+    "koreanText": "애플페이 되나요?",
+    "pronunciation": "ae-peul-pe-i doe-na-yo?",
+    "imageName": "iphone",
+    "examples": [
+      {
+        "englishText": "Do you take Samsung Pay?",
+        "koreanText": "삼성페이 되나요?"
+      },
+      {
+        "englishText": "Contactless, please",
+        "koreanText": "비접촉으로 결제할게요"
+      }
+    ]
+  },
+  {
+    "id": "shop_tryon",
+    "category": "Shopping",
+    "englishText": "Can I try this on?",
+    "koreanText": "입어봐도 돼요?",
+    "pronunciation": "i-beo-bwa-do dwae-yo?",
+    "imageName": "tshirt.fill",
+    "examples": [
+      {
+        "englishText": "It fits well",
+        "koreanText": "잘 맞아요"
+      },
+      {
+        "englishText": "It's too small",
+        "koreanText": "너무 작아요"
+      }
+    ]
+  },
+  {
+    "id": "shop_size",
+    "category": "Shopping",
+    "englishText": "Do you have another size?",
+    "koreanText": "다른 사이즈 있어요?",
+    "pronunciation": "da-reun sa-i-jeu i-sseo-yo?",
+    "imageName": "ruler.fill",
+    "examples": [
+      {
+        "englishText": "A bigger one, please",
+        "koreanText": "더 큰 거 주세요"
+      },
+      {
+        "englishText": "A smaller one, please",
+        "koreanText": "더 작은 거 주세요"
+      }
+    ]
+  },
+  {
+    "id": "shop_color",
+    "category": "Shopping",
+    "englishText": "Another color?",
+    "koreanText": "다른 색깔 있어요?",
+    "pronunciation": "da-reun saek-kkal i-sseo-yo?",
+    "imageName": "paintpalette.fill",
+    "examples": [
+      {
+        "englishText": "Do you have black?",
+        "koreanText": "검정색 있어요?"
+      },
+      {
+        "englishText": "Do you have white?",
+        "koreanText": "흰색 있어요?"
+      }
+    ]
+  },
+  {
+    "id": "shop_fitting",
+    "category": "Shopping",
+    "englishText": "Where's the fitting room?",
+    "koreanText": "탈의실 어디예요?",
+    "pronunciation": "tar-ui-sil eo-di-ye-yo?",
+    "imageName": "door.left.hand.closed",
+    "examples": [
+      {
+        "englishText": "Is anyone inside?",
+        "koreanText": "안에 누구 있어요?"
+      },
+      {
+        "englishText": "Can I use it?",
+        "koreanText": "써도 돼요?"
+      }
+    ]
+  },
+  {
+    "id": "shop_wrap",
+    "category": "Shopping",
+    "englishText": "Please wrap it",
+    "koreanText": "포장해주세요",
+    "pronunciation": "po-jang-hae-ju-se-yo",
+    "imageName": "gift.fill",
+    "examples": [
+      {
+        "englishText": "It's a gift",
+        "koreanText": "선물이에요"
+      },
+      {
+        "englishText": "Wrap them separately",
+        "koreanText": "따로 포장해주세요"
+      }
+    ]
+  },
+  {
+    "id": "shop_taxreceipt",
+    "category": "Shopping",
+    "englishText": "Tax refund receipt, please",
+    "koreanText": "텍스 리펀 영수증 주세요",
+    "pronunciation": "tek-seu ri-peon yeong-su-jeung ju-se-yo",
+    "imageName": "doc.badge.plus",
+    "examples": [
+      {
+        "englishText": "Here is my passport",
+        "koreanText": "여기 여권 있어요"
+      },
+      {
+        "englishText": "Where do I claim the refund?",
+        "koreanText": "환급 어디서 받아요?"
+      }
+    ]
+  },
+  {
+    "id": "accom_reservation",
+    "category": "Accommodation",
+    "englishText": "I have a reservation",
+    "koreanText": "예약했어요",
+    "pronunciation": "ye-yak-hae-sseo-yo",
+    "imageName": "calendar.badge.checkmark",
+    "examples": [
+      {
+        "englishText": "The reservation is under this name",
+        "koreanText": "이 이름으로 예약했어요"
+      },
+      {
+        "englishText": "Here is the confirmation",
+        "koreanText": "여기 예약 확인서예요"
+      }
+    ]
+  },
+  {
+    "id": "accom_checkin",
+    "category": "Accommodation",
+    "englishText": "Check-in, please",
+    "koreanText": "체크인 할게요",
+    "pronunciation": "che-keu-in hal-ge-yo",
+    "imageName": "key.fill",
+    "examples": [
+      {
+        "englishText": "Can I check in early?",
+        "koreanText": "일찍 체크인 돼요?"
+      },
+      {
+        "englishText": "Can I leave my luggage?",
+        "koreanText": "짐 맡길 수 있어요?"
+      }
+    ]
+  },
+  {
+    "id": "accom_checkout",
+    "category": "Accommodation",
+    "englishText": "Check-out, please",
+    "koreanText": "체크아웃 할게요",
+    "pronunciation": "che-keu-a-ut hal-ge-yo",
+    "imageName": "figure.walk.departure",
+    "examples": [
+      {
+        "englishText": "What time is check-out?",
+        "koreanText": "체크아웃 몇 시예요?"
+      },
+      {
+        "englishText": "Can you call a taxi?",
+        "koreanText": "택시 불러주세요"
+      }
+    ]
+  },
+  {
+    "id": "accom_wifi",
+    "category": "Accommodation",
+    "englishText": "What's the Wi-Fi password?",
+    "koreanText": "와이파이 비밀번호 뭐예요?",
+    "pronunciation": "wa-i-pa-i bi-mil-beon-ho mwo-ye-yo?",
+    "imageName": "wifi",
+    "examples": [
+      {
+        "englishText": "The Wi-Fi isn't working",
+        "koreanText": "와이파이가 안 돼요"
+      },
+      {
+        "englishText": "Is there free Wi-Fi?",
+        "koreanText": "무료 와이파이 있어요?"
+      }
+    ]
+  },
+  {
+    "id": "accom_towel",
+    "category": "Accommodation",
+    "englishText": "Extra towel, please",
+    "koreanText": "수건 더 주세요",
+    "pronunciation": "su-geon deo ju-se-yo",
+    "imageName": "shower.fill",
+    "examples": [
+      {
+        "englishText": "Toothbrush, please",
+        "koreanText": "칫솔 주세요"
+      },
+      {
+        "englishText": "Extra pillow, please",
+        "koreanText": "베개 더 주세요"
+      }
+    ]
+  },
+  {
+    "id": "accom_latecheckout",
+    "category": "Accommodation",
+    "englishText": "Is late check-out possible?",
+    "koreanText": "늦게 체크아웃 돼요?",
+    "pronunciation": "neut-ge che-keu-a-ut dwae-yo?",
+    "imageName": "clock.badge.exclamationmark",
+    "examples": [
+      {
+        "englishText": "Is there an extra fee?",
+        "koreanText": "추가 요금 있어요?"
+      },
+      {
+        "englishText": "Until 2 PM, please",
+        "koreanText": "2시까지 부탁해요"
+      }
+    ]
+  },
+  {
+    "id": "restroom_where",
+    "category": "Restroom",
+    "englishText": "Where is the restroom?",
+    "koreanText": "화장실이 어디예요?",
+    "pronunciation": "hwa-jang-shi-ri eo-di-ye-yo?",
+    "imageName": "toilet.fill",
+    "examples": [
+      {
+        "englishText": "Is there a restroom nearby?",
+        "koreanText": "근처에 화장실이 있나요?"
+      },
+      {
+        "englishText": "Can I use the restroom?",
+        "koreanText": "화장실 좀 써도 될까요?"
+      }
+    ]
+  },
+  {
+    "id": "restroom_paper",
+    "category": "Restroom",
+    "englishText": "There is no toilet paper",
+    "koreanText": "휴지가 없어요",
+    "pronunciation": "hyu-ji-ga eop-seo-yo",
+    "imageName": "square.stack.3d.up",
+    "examples": [
+      {
+        "englishText": "Can I get some toilet paper?",
+        "koreanText": "휴지 좀 주시겠어요?"
+      }
+    ]
+  },
+  {
+    "id": "emerg_help",
+    "category": "Emergency",
+    "englishText": "Help!",
+    "koreanText": "살려주세요!",
+    "pronunciation": "sal-lyeo-ju-se-yo!",
+    "imageName": "sos",
+    "examples": [
+      {
+        "englishText": "It's an emergency",
+        "koreanText": "응급상황이에요"
+      },
+      {
+        "englishText": "Please call someone",
+        "koreanText": "누구 좀 불러주세요"
+      }
+    ]
+  },
+  {
+    "id": "emerg_police",
+    "category": "Emergency",
+    "englishText": "Call the police",
+    "koreanText": "경찰 불러주세요",
+    "pronunciation": "gyeong-chal bul-leo-ju-se-yo",
+    "imageName": "shield.fill",
+    "examples": [
+      {
+        "englishText": "Where is the police station?",
+        "koreanText": "경찰서가 어디예요?"
+      },
+      {
+        "englishText": "I want to report a theft",
+        "koreanText": "도난 신고할게요"
+      }
+    ]
+  },
+  {
+    "id": "emerg_ambulance",
+    "category": "Emergency",
+    "englishText": "Call an ambulance",
+    "koreanText": "구급차 불러주세요",
+    "pronunciation": "gu-geup-cha bul-leo-ju-se-yo",
+    "imageName": "cross.case.fill",
+    "examples": [
+      {
+        "englishText": "Someone is hurt",
+        "koreanText": "누가 다쳤어요"
+      },
+      {
+        "englishText": "It's serious",
+        "koreanText": "심각해요"
+      }
+    ]
+  },
+  {
+    "id": "emerg_passport",
+    "category": "Emergency",
+    "englishText": "I lost my passport",
+    "koreanText": "여권을 잃어버렸어요",
+    "pronunciation": "yeo-gwon-eul ir-eo-beo-ryeo-sseo-yo",
+    "imageName": "person.crop.rectangle.fill",
+    "examples": [
+      {
+        "englishText": "I lost my wallet",
+        "koreanText": "지갑을 잃어버렸어요"
+      },
+      {
+        "englishText": "I lost my phone",
+        "koreanText": "핸드폰을 잃어버렸어요"
+      }
+    ]
+  },
+  {
+    "id": "emerg_hospital",
+    "category": "Emergency",
+    "englishText": "Where is the hospital?",
+    "koreanText": "병원이 어디예요?",
+    "pronunciation": "byeong-won-i eo-di-ye-yo?",
+    "imageName": "cross.circle.fill",
+    "examples": [
+      {
+        "englishText": "Where is the pharmacy?",
+        "koreanText": "약국이 어디예요?"
+      },
+      {
+        "englishText": "I need a doctor",
+        "koreanText": "의사가 필요해요"
+      }
+    ]
+  },
+  {
+    "id": "emerg_sick",
+    "category": "Emergency",
+    "englishText": "I'm sick",
+    "koreanText": "아파요",
+    "pronunciation": "a-pa-yo",
+    "imageName": "thermometer.medium",
+    "examples": [
+      {
+        "englishText": "My stomach hurts",
+        "koreanText": "배가 아파요"
+      },
+      {
+        "englishText": "I have a headache",
+        "koreanText": "머리가 아파요"
+      }
+    ]
+  }
+]
