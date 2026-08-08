@@ -1,0 +1,83 @@
+# ─── macOS ────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# ─── Xcode ────────────────────────────────────────
+# User-specific Xcode state (window layout, breakpoints, active scheme, etc.)
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad
+
+# Xcode workspace state (per-user)
+*.xcworkspace/xcuserdata/
+
+# Derived / build outputs
+build/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# Xcode archives
+*.xcarchive
+
+# ─── Swift Package Manager ────────────────────────
+.build/
+.swiftpm/
+Packages/
+Package.pins
+Package.resolved
+# Note: If you want reproducible builds across machines/CI, remove the line above
+# and commit Package.resolved. Common practice for apps: commit it.
+
+# ─── CocoaPods / Carthage (not used here, but future-proofing) ─
+Pods/
+Carthage/Build/
+Cartfile.resolved
+
+# ─── Fastlane (future-proofing) ───────────────────
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# ─── Firebase Hosting ─────────────────────────────
+# Local Firebase CLI state
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+ui-debug.log
+
+# ─── Env / Secrets ────────────────────────────────
+.env
+.env.local
+*.pem
+*.p12
+*.mobileprovision
+*.cer
+GoogleService-Info.plist
+
+# Real production AdMob / third-party IDs live here — never commit.
+Config/Secrets.xcconfig
+
+# ─── Editor / IDE ─────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ─── Node (in case any tooling gets added) ────────
+node_modules/
+npm-debug.log
+yarn-error.log
